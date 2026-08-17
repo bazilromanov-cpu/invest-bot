@@ -1,0 +1,6 @@
+pytelegrambotapi
+yfinance
+requests
+pandas
+matplotlib
+mplfinance
